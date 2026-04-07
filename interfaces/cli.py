@@ -56,4 +56,4 @@ def run_cli(engine):
         time.sleep(1)
 
     clear()
-    print("Your pet has died.")
+    print("Gloob is dead. Bear this cross.")
