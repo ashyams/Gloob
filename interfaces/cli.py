@@ -6,7 +6,7 @@ import os
 def clear():
     os.system("cls" if os.name == "nt" else "clear")
 
-
+# ░M░Y░ ░G░L░O░O░B░ ░I░N░ ░B░I░O░
 def bar(value: float, length: int = 20) -> str:
     filled = int((value / 100) * length)
     return "█" * filled + "░" * (length - filled)

@@ -1,8 +1,9 @@
 import time
 import threading
+from interfaces.cli import run_cli
 
 from pet.model import Pet
-from pet.mechanics import GameEngine
+from pet.interactions import GameEngine
 
 
 def input_loop(engine: GameEngine):
@@ -24,8 +25,8 @@ def input_loop(engine: GameEngine):
 def main():
     pet = Pet("Gloob")
     engine = GameEngine(pet)
+    run_cli(engine)
 
-    # Start input thread
     thread = threading.Thread(target=input_loop, args=(engine,), daemon=True)
     thread.start()
 
